@@ -1,0 +1,6 @@
+venv
+helper.txt
+# .gitignore
+venv/
+__pycache__/
+*.pyc
